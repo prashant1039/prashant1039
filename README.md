@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 I’m a Computer Science B.Tech student at Graphic Era Hill University with a strong interest in Full Stack Development and Machine Learning. I’ve completed several projects where I’ve designed and developed full-stack applications and implemented ML models to address real-world challenges. I genuinely enjoy exploring new technologies, building meaningful solutions, and constantly improving my skills.
 
 
